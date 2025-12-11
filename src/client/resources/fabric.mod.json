@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "extraelytra",
+  "version": "${version}",
+  "name": "ExtraElytra",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/extraelytra/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "net.oak.extraelytra.KittyInitializer"
+    ]
+  },
+  "mixins": [
+    "extraelytra.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.3",
+    "fabric": "*",
+    "minecraft": "1.21.10"
+  }
+}
